@@ -30,8 +30,9 @@ WireFrame
 
 
 Screens In Sequence : Let's discuss the flow
-IntroScreen 
-
+Screen 1 : IntroScreen 
+Screen 2 : GetStartedScreen
+Screen 3 : 
   
 
 
