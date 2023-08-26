@@ -42,6 +42,29 @@ WireFrame
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/f5baf91c-eec0-4d6b-9a3e-53fb09bc6cb5) -> Duc
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/a98f86b5-932a-4e60-8736-9873d23187da) -> Duc
 
+//Weekend 
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/5bbbcf7c-8bdd-4a4e-8d84-aff6df92c085) - Shiyan
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/fbf88e20-2144-4808-a4cb-045ec1afbe8b) - Shiyan
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/fe72006d-5d92-4523-84ad-a6a05903037a) - Pavani
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/2fa4e59c-9803-4186-b386-61ed27f10bed) - Pavani
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/d9357662-1651-4d1c-afa1-02b2be95a5d6) - Amar
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/a255100a-0702-4dd6-8949-c70a3b283217) - Amar
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/8ac22329-ee53-4ece-9fc4-dff5064ed36e) - yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/3a59cd02-b4e0-43a7-87df-6145ea0405bb) - yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/fe36e1d2-466b-4057-a25d-320c02e451d7) - Duc
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/b9e83045-9892-4ba1-893b-79e924d75903) - Duc
+
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/5a8e6bbc-576e-42c3-8112-eb98e73781a5) - Abhishek
+
+
+
+
+
+
+
+
+
+
 
 
 
