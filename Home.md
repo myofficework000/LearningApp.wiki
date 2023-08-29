@@ -82,18 +82,10 @@ WireFrame
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/a29f4abc-2b31-4fa5-8e25-fdf3590d7497)-Shiyan
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/308ff4ba-16e0-435e-8c1c-91b09cdfe330)- AMar
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/4b457b8f-e5d6-4bf7-adb2-8e86746853cb)- Amar
-
-
-
-
-
-
-
-
-
-
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/5a8e6bbc-576e-42c3-8112-eb98e73781a5) - Abhishek
 
+1. Implement Dagger Hilt
+2. Add localization
 
 
 
