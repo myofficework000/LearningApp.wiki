@@ -67,6 +67,25 @@ WireFrame
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/78773687-a43c-45e5-842a-4511746eeaff) - Amar
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/b388e94f-7d07-4153-a7af-1b837adc782f) - Amar
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/26363bde-2e3c-47d2-b729-e22259990b6e) - Amar
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/650bea0d-68d0-4b1e-8d37-2539b8317256) - Duc
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/5ccb4724-fd1b-4972-82cc-35a16543f227) - Duc (check logic ViewPager)
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/6ca4be9d-9e62-4b3b-9c66-484124a30729) - Duc 
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/a7328881-d342-4622-9f19-4ce02ed7315c) - PaVANI
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/769112d9-dbac-4998-888b-1aeff8b819ef)PaVANI
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/e2842d86-ccee-4eef-ae30-e52d7bdcaa28)PaVANI
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/ca051dda-9bbb-48f8-8def-a4e324102c54)PaVANI
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/01bcb2ec-8f75-4327-b55e-694ce495e353) -PaVANI
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/86b95c6e-3316-41fb-a8e0-3a99270bea82) - Yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/8b180487-ad74-497f-bfaf-cb1ec8ae6ad8) - Yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/e606163e-5fef-49f6-97ab-384099050fce) - yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/0e1d0b64-1639-436f-adfc-cd241d26679f) - yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/a29f4abc-2b31-4fa5-8e25-fdf3590d7497)-Shiyan
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/308ff4ba-16e0-435e-8c1c-91b09cdfe330)- AMar
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/4b457b8f-e5d6-4bf7-adb2-8e86746853cb)- Amar
+
+
+
+
 
 
 
