@@ -83,8 +83,17 @@ WireFrame
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/308ff4ba-16e0-435e-8c1c-91b09cdfe330)- AMar
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/4b457b8f-e5d6-4bf7-adb2-8e86746853cb)- Amar
 ![image](https://github.com/myofficework000/LearningApp/assets/51234843/5a8e6bbc-576e-42c3-8112-eb98e73781a5) - Abhishek
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/980022df-9fa9-4418-b959-2acd6cdb4c99) - Yaon
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/53b757c7-28a1-41ac-85cb-058c04da6a09) - Pavani
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/67b5d3a3-88c9-4e27-b79f-147f90fe2735) - Duc
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/344d3992-0cfa-4d56-ab55-e527d57007b7) - Duc
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/e0aeb73f-4662-426a-a91e-b4ee365153c7) - Amar
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/736679cb-513d-42f4-8429-af7955edca4f)- Shiyan
+![image](https://github.com/myofficework000/LearningApp/assets/51234843/ef374add-f714-4e37-afb9-a780cd321f45)- Shiyan
 
-1. Implement Dagger Hilt
+
+
+
 2. Add localization
 
 
